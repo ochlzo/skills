@@ -12,7 +12,7 @@
 
 For reported failures, prefer a safe reproduction. Inspection and preliminary hypotheses can precede reproduction. Rank plausible explanations by evidence as needed. Share alternatives when they affect a check or decision. Distinguish an established cause from a verified correction.
 
-During explicit $cholo-mode sessions, consult relevant guidance from the [diagnosing-bugs procedure](../../diagnosing-bugs/SKILL.md) for intermittent failures, conflicting evidence, or performance regressions. Keep the standalone skill inactive. Diagnosis alone ends with findings.
+Run the [diagnosing-bugs procedure](../../diagnosing-bugs/SKILL.md) for requested diagnosis. During other investigations, consult relevant parts for intermittent failures, conflicting evidence, or performance regressions. Diagnosis alone ends with findings.
 
 For historical questions, follow [the decision trail](../../why/SKILL.md) and separate motive from present behavior. Use [measurement checks](../references/benchmark.md) before drawing performance conclusions.
 

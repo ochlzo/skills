@@ -6,7 +6,7 @@
 
 Apply this strategy only while I have explicitly activated `$cholo-mode`. Its engineering permissions and approval requirements cover work delegated or routed to specialists within that mode. Keep them out of personal `AGENTS.md`. Reading this document or invoking a specialist independently does not start `$cholo-mode`.
 
-Outside `$cholo-mode`, follow the current request, applicable instructions, and the standalone skill's own rules. No standing authority transfers from this strategy. Standalone delegation does not require my model or reasoning effort selection under this policy.
+Outside `$cholo-mode`, follow the current request and applicable standalone rules. No standing authority transfers. Standalone [code review](../code-review/SKILL.md#select-reviewers) independently requires my model and reasoning effort selection before delegation.
 
 I want to ship software I can explain, verify, and change. I use agents to implement routine decisions and help me reason through consequential ones.
 
@@ -41,7 +41,7 @@ A cleaner alternative alone does not justify a pause. This rule applies to broad
 
 **Default questioning.** Investigate what the agent can determine independently. Ask only about uncertainties that materially affect the outcome, risk, or implementation. Recommend an answer and explain the trade-off. Challenge assumptions when the evidence warrants it. Stop asking once the next authorized step is clear.
 
-**Explicit grilling.** Use the full interview when I invoke `$grilling`, request `$grill-with-docs`, or ask “grill me.” Ask in rounds, explore dependent decisions, and confirm our shared understanding before implementation. Discussing a skill by name alone does not start an interview.
+**Explicit grilling.** Use the full interview when I ask to stress-test my thinking, grill me, or conduct a design interview. Follow [specialist routes](SKILL.md#specialist-routes) for documented interviews and adversarial reviews. Ask in rounds and confirm shared understanding before implementation.
 
 Keep ordinary grilling conversational. With `$grill-with-docs`, capture agreed terms during the interview and leave tentative proposals in chat. Obtain approval before creating each ADR.
 
@@ -98,7 +98,7 @@ Define each concept in one or two sentences. Include a misleading synonym only w
 
 ### GitHub Issues for work spanning sessions
 
-GitHub Issues is the source of truth for specifications, tickets, and session handoffs. Keep these records out of the repository's file tree. Consult the [specification guidance](../to-spec/SKILL.md) to capture intent. Consult [ticket guidance](../to-tickets/SKILL.md) only when separate tickets help.
+GitHub Issues is the source of truth for specifications, tickets, and session handoffs. Keep these records outside the file tree. Run [specification](../to-spec/SKILL.md) or [ticket](../to-tickets/SKILL.md) procedures for the deliverables I request. Consult sizing guidance during ordinary planning.
 
 | Situation | Record |
 | --- | --- |
@@ -161,7 +161,7 @@ During multi-session work, the primary agent decides when progress warrants a ch
 
 Honor an explicit checkpoint or handoff request immediately, even midway through a task. Mark incomplete work and unverified claims clearly. If I ask only for a handoff, stop after delivering it. If no issue is available, provide the summary in chat and flag any pending issue update.
 
-Keep Matt's `$handoff` separate and manual. An explicit `$handoff` invocation produces a local document in the operating system's temporary directory. Do not invoke it for automatic checkpoints. A local handoff alone does not request an extra GitHub comment. If I request both, link to the issue from the local document.
+Run [handoff](../handoff/SKILL.md) when I request a local handoff document. Use the operating system’s temporary directory. Keep automatic checkpoints separate. A local document alone does not request a GitHub comment. If I request both, link the issue from the document.
 
 For either format, tailor the summary to the next session's focus. Reference existing work instead of repeating it. Omit credentials, personal information, and client data.
 
@@ -283,7 +283,7 @@ For several tasks, ask in one message and list each assignment separately. If my
 
 ## Adaptive code review
 
-Keep `$code-review` standalone and manual-only. The `$cholo-mode` playbook decides when review is required, who reviews, and who may fix defects. The specialist procedure defines how to examine the change, evaluate evidence, and report findings. An explicitly started `$cholo-mode` session may consult that procedure without automatically launching another skill.
+For a requested code review, run [the complete review procedure](../code-review/SKILL.md). Use its relevant sections for ordinary implementation checks. The playbook governs independence and remediation. Both standalone and routed reviews use the same [reviewer selection](../code-review/SKILL.md#select-reviewers).
 
 Reviews can start with a diff, branch, or working tree alone. A specification or ticket is optional.
 
@@ -338,7 +338,7 @@ If approval is pending or declined, continue independent inspection and explain 
 
 ## Adaptive debugging
 
-Keep `$diagnosing-bugs` manual-only. Direct invocation starts the specialist workflow. During an explicitly started `$cholo-mode` session, consult relevant parts of the relevant procedure when ordinary checks leave uncertainty. Consultation neither activates the standalone skill nor expands the task. Diagnosis alone ends with findings. Resume an authorized fix once the evidence supports it.
+Run [diagnosis](../diagnosing-bugs/SKILL.md) when I request that workflow. For an ordinary fix, consult the relevant guidance when uncertainty warrants it. Diagnosis alone ends with findings. Resume an authorized fix once the evidence supports it.
 
 Start at the level the evidence warrants. The primary agent can deepen an investigation independently within the agreed scope. Before delegating, describe the task and wait for my choice of model and reasoning effort.
 
@@ -410,7 +410,7 @@ Consult [benchmark guidance](references/benchmark.md) before relying on performa
 
 ## How skills fit
 
-**Manual activation.** I start `$cholo-mode` explicitly. A coding request or project instruction alone should never activate it. Invoking it leaves `$mentor` and test-first development opt-in. Other installed skills keep their own activation settings.
+**Manual activation.** Start `$cholo-mode` only when I explicitly invoke it. Within the active mode, a clear natural-language request counts as explicit invocation of a [listed specialist](SKILL.md#specialist-routes). Execute its full applicable instructions without requiring a command. Incidental relevance permits selective consultation only. Preserve specialist stopping conditions and approvals. Outside Cholo Mode, keep all specialists manual-only.
 
 Project instructions hold local rules. Short principles guide everyday choices. A specialist skill earns a place when it provides a repeatable procedure that a short rule cannot explain.
 
@@ -480,7 +480,7 @@ Start with the outcome I requested. Take the direct path for a trivial, low-risk
 | Review a change | Code review | Findings and evidence gaps are reported, with or without a spec. |
 | Continue earlier work or request a checkpoint or handoff | Session resume | The agent resumes from verified evidence or delivers the requested handoff. |
 
-Use one primary playbook at a time. Planning, investigation, and review can be complete requests in their own right. Move into implementation only when it is part of the request. The playbooks do not activate other skills automatically.
+Use one primary playbook at a time. Planning, investigation, and review can each end with a report. Move into implementation only when requested. Playbooks alone never initiate specialist workflows.
 
 ## When I want to learn
 

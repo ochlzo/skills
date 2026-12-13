@@ -13,15 +13,13 @@
 
 **Explicit request · Grilling**
 
-Use the full interview for explicit requests to grill, including $grilling and $grill-with-docs. Discussing either skill leaves the default in place.
+Use [grilling](../../grilling/SKILL.md) for an explicit interview or a request to stress-test the user's thinking. Use [grilling with docs](../../grill-with-docs/SKILL.md) when the interview includes documenting decisions. Follow the selected interview once. Delegate required environment lookups under the [model selection rules](../STRATEGY.md#adaptive-delegation). Keep ordinary feedback adaptive.
 
-1. Map the decisions and their dependencies within the requested scope.
-2. Delegate required environment lookups during either interview. Describe each task and wait for the user's model and reasoning effort selection before launch.
-3. Ask independent questions while waiting. Number each question and recommend an answer.
-4. Reassess dependencies after each round of answers and lookup results. Defer questions until their prerequisites are settled.
-5. Summarize the agreed decisions and any deliberate deferrals. Confirm shared understanding before implementation.
+Confirm shared understanding before implementation. Keep tentative terms in chat and obtain approval before creating each ADR.
 
-Keep ordinary grilling conversational. With $grill-with-docs, update agreed glossary terms as they emerge. Keep tentative definitions in chat and obtain approval before creating each ADR.
+**Requested specification or tickets**
+
+Run [To Spec](../../to-spec/SKILL.md) to turn agreed intent into a specification. Run [To Tickets](../../to-tickets/SKILL.md) to break work into requested tickets. When both are requested, prepare the specification first and preview one batch. Wait for publication approval. An ordinary planning request can end with the plan.
 
 When a proposal could affect stored data, external integrations, or other consumers, consult the [blast-radius guidance](../../blast-radius/SKILL.md). Capture compatibility constraints and unresolved risks in the plan.
 

@@ -10,7 +10,7 @@
 4. Repeat the original scenario under comparable conditions when feasible. Run targeted checks and explain any limits of substitute evidence.
 5. Inspect the diff and complete the required review. Distinguish the confirmed cause from any remaining hypotheses.
 
-Within an explicit $cholo-mode session, consult the [diagnosing-bugs guidance](../../diagnosing-bugs/SKILL.md) when routine checks or repeated corrections fail. Keep the standalone skill inactive. Resume the authorized fix once the evidence supports it. Existing experiment and delegation rules still apply.
+Run [diagnosis](../../diagnosing-bugs/SKILL.md) when explicitly requested, including in plain language. Otherwise, consult the relevant guidance when routine checks or repeated corrections fail. Resume the authorized fix once evidence supports it. Existing experiment and delegation rules apply.
 
 ### Adaptive root-cause correction
 

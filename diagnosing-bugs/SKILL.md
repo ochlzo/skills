@@ -7,9 +7,9 @@ description: Investigate failures using evidence, proportionate reproduction, an
 
 ## Manual activation and adaptive escalation
 
-Start the standalone workflow only when the user explicitly invokes `$diagnosing-bugs`. Reporting an error or mentioning the skill during planning leaves it inactive.
+Outside Cholo Mode, start only on explicit `$diagnosing-bugs` invocation. Inside it, a request to diagnose a failure or investigate a regression selects the full workflow. A symptom report alone leaves it inactive.
 
-Within an explicitly started `$cholo-mode` session, use ordinary investigation or bug-fix steps for straightforward failures. Consult only the relevant diagnostic guidance when evidence conflicts, failures recur intermittently, performance regresses, or repeated corrections fail.
+During routine investigation or fixing in Cholo Mode, consult relevant diagnostic guidance when evidence conflicts, failures recur, or earlier corrections fail. Honor explicit diagnosis requests even for straightforward failures.
 
 Return to the original task once the uncertainty is resolved. Diagnosis alone ends with findings. A requested fix continues through verification and review. Existing experiment and delegation approvals still apply.
 

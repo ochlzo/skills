@@ -35,7 +35,7 @@ For checkpoint or handoff requests, go directly to the section below.
 - **Decision trail.** For consequential choices, include decision, reason, evidence, and observed result or remaining uncertainty in the existing checkpoint. Link relevant commits or approved ADRs. Keep rejected alternatives only when they explain the trade-off. Avoid per-step logs, duplicate comments, and local tracking files. Honor [issue permissions](../STRATEGY.md#github-issue-permissions).
 
 - **Explicit request.** Honor a checkpoint or handoff request immediately, even between milestones. Use the active issue unless the user specifies another destination. If no issue is available, summarize in chat and flag any pending update.
-- **Local handoff.** Keep Matt's $handoff manual. When explicitly invoked, use the operating system's temporary directory. Avoid an extra issue comment unless requested. If both formats are requested, reference the issue from the local document.
+- **Local handoff.** When asked for a local handoff file, run [handoff](../../handoff/SKILL.md). A local file alone needs no GitHub comment. If both formats are requested, reference the issue from the file.
 
 1. Check the branch, latest commit, unpushed commits, and uncommitted changes. Identify which work exists only locally.
 2. Summarize completed work, decisions, verification evidence, and remaining uncertainty. Distinguish reported results from checks you confirmed.

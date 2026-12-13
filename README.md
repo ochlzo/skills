@@ -18,13 +18,28 @@ $why Find out why this service retries twice. Cite the decision if you can.
 
 Cholo Mode uses [seven playbooks](cholo-mode/playbooks) and [24 engineering principles](cholo-mode/principles). It chooses a playbook for the current task and consults relevant guidance as needed. An explanation or a review can be a complete task.
 
+## Ask for a workflow in plain language
+
+Once you start `$cholo-mode`, describe what you want. It follows the [matching specialist procedure](cholo-mode/SKILL.md#specialist-routes) without requiring the skill name.
+
+| Ask in the active project | What happens |
+| --- | --- |
+| “Review my staged changes.” | Run code review. Leave the code unchanged unless fixes were requested. |
+| “Stress-test my thinking.” | Start a structured interview. |
+| “Try to break this implementation.” | Run an adversarial assessment. |
+| “Turn this into a spec and break it into tickets.” | Draft both and wait for approval before publishing. |
+| “What could this change break?” | Trace downstream effects. |
+| “How does code review work?” | Explain the process without starting a review. |
+
+Routine implementation checks can borrow guidance without launching another workflow. Outside Cholo Mode, invoke specialists manually.
+
 ## Before enabling Cholo Mode
 
 Read the [engineering strategy](cholo-mode/STRATEGY.md) and adapt the permissions to your workflow. They apply to the selected project in the current conversation. Switching projects or starting a new conversation requires another explicit invocation.
 
 - The strategy allows verified local commits and certain GitHub issue updates, including closing verified implementation tickets.
 - It asks before pushes, merges to main, pull requests, new specifications, and disposable experiments.
-- You choose the model and reasoning effort before delegation within Cholo Mode.
+- You choose the model and reasoning effort before delegation in Cholo Mode and standalone code review. Solo reviews skip that question.
 - Sensitive changes require independent review. An unavailable reviewer leaves that review pending.
 
 These are instructions for the agent. Your environment controls tool access and permissions.

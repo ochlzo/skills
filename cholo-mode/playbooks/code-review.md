@@ -6,7 +6,7 @@
 
 **When to use the specialist**
 
-Keep $code-review standalone and manual-only. During an explicitly requested $cholo-mode session, consult the [review procedure](../../code-review/SKILL.md) for scope, checks, and reporting. Merge findings into one report.
+For a requested code review, run the full [review procedure](../../code-review/SKILL.md), including plain-language requests. For checks incidental to implementation, consult the relevant sections only. Keep one review report.
 
 When a change could affect consumers beyond the diff, consult the [blast-radius guidance](../../blast-radius/SKILL.md). Integrate its findings into the existing review. Keep the standalone skill inactive unless explicitly invoked.
 
@@ -22,7 +22,7 @@ Require independent review for architecture, security, client isolation, data in
 
 The primary agent decides how many reviewers to run in parallel. There is no fixed cap. Use the fewest reviewers needed. Divide assignments by risk and avoid duplicate work unless independent corroboration adds value. The seven prompts do not determine reviewer count.
 
-The primary agent reconciles conflicting findings against the evidence and delivers one report. Before delegation, describe each assignment and wait for the user's choice of model and reasoning effort for it.
+Use the shared [reviewer selection steps](../../code-review/SKILL.md#select-reviewers) before delegation. Ask once per assignment, even when both procedures apply. Reconcile conflicting findings against the evidence.
 
 **Review handoff**
 

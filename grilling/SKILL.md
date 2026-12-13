@@ -3,7 +3,7 @@ name: grilling
 description: Conduct an explicitly requested design interview with delegated fact-finding.
 ---
 
-Begin only on an explicit grilling request, including “grill me” or `$grill-with-docs`. A request for ordinary feedback or a discussion about this skill leaves it inactive.
+Begin when explicitly invoked, including through `$grill-with-docs`. Inside active Cholo Mode, requests such as “stress-test my thinking” or “grill me” select this interview. Outside it, keep standalone activation manual. Leave routine feedback and discussions about the skill conversational.
 
 Only within active `$cholo-mode`, follow [delegation rules](../cholo-mode/STRATEGY.md#adaptive-delegation). Describe each required lookup and wait for the user's model and reasoning effort selection. Outside that mode, retain normal fact-finding delegation. If delegation is unavailable, disclose the limitation and continue independent questions.
 

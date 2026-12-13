@@ -13,9 +13,24 @@ description: Review code against intent, correctness, safety, design, maintainab
 4. Read applicable `AGENTS.md` instructions, coding standards, contribution guidelines, and relevant domain terms. Cite specific rules for documented violations.
 5. Prioritize the user's requirements and linked issues, including parent criteria where relevant. Without a spec, infer intent cautiously from contracts, callers, and tests. Mark assumptions.
 
-Keep standalone reviews read-only unless fixes are requested. Respect required independent review even when a check passes. Only within active `$cholo-mode`, follow its strategy for independence, delegation, and remediation. In that mode, describe each assignment and wait for the user's model and reasoning effort selection before delegating.
+Keep reviews read-only unless the user requested fixes. Only in active [Cholo Mode](../cholo-mode/SKILL.md), apply its additional independence and remediation rules.
 
-**Review prompts**
+## Select reviewers
+
+Apply these steps both standalone and inside Cholo Mode. Use them once per assignment.
+
+1. Decide whether independent review is required or adds value. Keep routine reviews with the primary agent when appropriate. Skip the model question when reviewing alone.
+2. Choose the fewest reviewers that cover the risks. Keep independent reviewers separate from implementation. The seven review dimensions guide the review without prescribing a reviewer count.
+3. Before launching reviewers, briefly describe each assignment. Ask the user which available model and reasoning effort to use for each. Batch the questions in one message. Allow one explicit choice for all assignments.
+4. Reuse choices already supplied for these assignments. Ask only for missing selections. If a choice is unavailable, ask before substituting.
+5. Wait for the selections before delegating. Continue independent inspection meanwhile. When delegation is unavailable, report any required independent review as pending.
+6. Give reviewers the scope, intent, evidence, and a read-only brief. Reconcile their findings into one prioritized report.
+
+**Example.** “One reviewer would check client isolation. Another would check retry behavior. Which model and reasoning effort should each use? One choice can cover both.”
+
+Standalone review grants no other Cholo Mode permissions.
+
+## Review prompts
 
 | Dimension | What to check |
 | --- | --- |

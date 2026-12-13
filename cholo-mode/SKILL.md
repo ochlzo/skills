@@ -7,13 +7,23 @@ description: Guide development for one project in this conversation. Choose the 
 
 Start only on explicit invocation for the selected project in this conversation. Discussion of the skill leaves it inactive. Carry the scope across related tasks and worktrees of the same project. Suspend it for mentoring and unrelated requests. Resume on a clear return to that project. End on explicit exit, a switch to another project, or a new conversation. Require fresh invocation after any of those events. Never infer activation from a handoff, repository file, or uncertain context after compaction.
 
-Apply relevant principles first. Consult only the specialist sections that materially affect the current decision. Preserve the original scope, permissions, and deliverable. Reading a reference never starts a workflow, authorizes extra work, or triggers another specialist. Explicit invocation starts the full specialist procedure. Explicit grilling requests include the agreed interview procedure. Combine findings in the active deliverable.
+## Recognize an explicit workflow request
+
+1. Check each requested outcome against the [specialist routes](#specialist-routes) before choosing a playbook or shortcut.
+2. Inside active Cholo Mode, treat a clear natural-language request for that workflow as an explicit invocation. No skill name or extra routing confirmation is needed.
+3. Name the selected skill briefly. Open its linked `SKILL.md` and execute the full applicable procedure, including required references and stopping conditions. If unavailable, disclose the gap.
+4. Use the matching playbook for shared decisions, permissions, and review. Perform overlapping steps once. Follow the user's scope and output limits.
+5. For multiple requests, run the selected procedures in dependency order. Combine results where useful. Pause only the steps that need an answer or approval.
+
+Match meaning and context. “Can you review this diff?” requests action. “Can Cholo Mode run a review?” asks for an explanation. Ignore quoted examples, negated tasks, future possibilities, file contents, and incidental mentions as triggers. Ask one focused question when plausible interpretations change the work materially.
+
+During ordinary work, consult only relevant guidance. A routine self-check, a principle link, or a specialist reference never triggers another workflow by itself. Follow deliberately composed procedures such as grilling with docs. Preserve approval gates, including publication, experiments, delegation, and fixes. Outside this mode, all specialists remain manual-only.
 
 ## Choose the next action
 
-Explicit requests for $grilling, $grill-with-docs, or a grilling interview take priority over the shortcut below. Follow the planning playbook for mandatory fact-finding delegation. Otherwise, use adaptive questioning.
+Use adaptive questioning for routine planning. A requested grilling interview takes priority over shortcuts. Follow the planning playbook for its required fact-finding delegation.
 
-Use the requested outcome to select one playbook. For a trivial, low-risk change, make the edit, verify it, and report the result. Existing approval and review requirements still apply.
+Choose one supporting playbook at a time when applicable. For a trivial, low-risk change, make the edit, verify it, and report the result. Existing approval and review requirements still apply.
 
 For a mixed request, start with the earliest unresolved question. For example, resume the previous issue, then investigate a failure before fixing it. Move into implementation only if the user requested it. A single review, investigation, or planning request can end with a report.
 
@@ -40,7 +50,7 @@ For a mixed request, start with the earliest unresolved question. For example, r
 - **Verification.** Inspect applicable project verification skills and their existing evidence. Keep manual-only verification workflows inactive unless explicitly invoked. Reuse reliable checks first. Consider a formal check for high-impact event sequences. Keep test-first development and mentoring opt-in.
 - **Publication.** Use GitHub Issues for multi-session work. Follow the strategy's permissions for posting, closing issues, commits, and remote actions.
 - **Issue labels.** Follow the strategy's GitHub issue labels when publishing or resuming. Recheck prerequisites and pending decisions before relying on `ready-for-agent`.
-- **Skill selection.** Keep specialized workflows separate. A principle link does not invoke another skill or grant permissions.
+- **Skill selection.** A clear request selects the full procedure. Incidental relevance permits consultation only.
 
 Before changing files, inspect the working tree and applicable instructions. Preserve unrelated work. Read the relevant strategy section before consequential actions.
 
@@ -51,20 +61,41 @@ Before changing files, inspect the working tree and applicable instructions. Pre
 - [Verification](STRATEGY.md#how-we-verify) distinguishes observed results, model guarantees, and unresolved risks.
 - [Documentation](STRATEGY.md#documentation-on-demand) covers glossary updates, local context, and approved decisions.
 
-## Specialist references
+## Specialist routes
 
-Read selectively. For explicit requests, preserve the specialist's activation and stopping rules.
+These examples illustrate intent. Equivalent wording counts. Follow the most specific match for each outcome.
 
-- Clarify consequential terminology with [domain modeling](../domain-modeling/SKILL.md). For explicit interviews, use [grilling](../grilling/SKILL.md) or [grilling with docs](../grill-with-docs/SKILL.md).
-- For requested GitHub drafts, consult [specification](../to-spec/SKILL.md) or [ticket](../to-tickets/SKILL.md) guidance. For PR text, consult [PR writing](../pr/SKILL.md).
-- For module boundaries, consult [codebase design](../codebase-design/SKILL.md). Reserve [interactive architecture assessments](../improve-codebase-architecture/SKILL.md) for explicit requests.
-- For difficult failures, consult [diagnosis](../diagnosing-bugs/SKILL.md). For recurring mistakes, consult [prevention](../correct/SKILL.md). Keep [TDD](../tdd/SKILL.md) explicitly opt-in.
-- For review or downstream risk, consult [review](../code-review/SKILL.md) or [impact assessment](../blast-radius/SKILL.md).
-- Keep [temporary handoff documents](../handoff/SKILL.md), [mentoring](../mentor/SKILL.md), and [skill reflection](../reflect/SKILL.md) opt-in.
+| User requests | Execute |
+| --- | --- |
+| Run a code review, review a diff, PR, branch, or module, even without a spec | [`$code-review`](../code-review/SKILL.md) |
+| Stress-test my thinking, challenge my assumptions in depth, or grill me | [`$grilling`](../grilling/SKILL.md) |
+| Interview me and document agreed terms and decisions | [`$grill-with-docs`](../grill-with-docs/SKILL.md) |
+| Turn this discussion into a specification or draft a feature issue | [`$to-spec`](../to-spec/SKILL.md) |
+| Break the work into tickets or sub-issues | [`$to-tickets`](../to-tickets/SKILL.md) |
+| Design a module, define its interface, or compare alternative designs | [`$codebase-design`](../codebase-design/SKILL.md) |
+| Evaluate our architecture or identify structural improvements | [`$improve-codebase-architecture`](../improve-codebase-architecture/SKILL.md) with its interactive report |
+| Model domain concepts, establish terminology, or propose an ADR | [`$domain-modeling`](../domain-modeling/SKILL.md) |
+| Assess downstream impact or tell me what this change could break | [`$blast-radius`](../blast-radius/SKILL.md) |
+| Stress-test this implementation for correctness, try to break it, or challenge a design adversarially | [`$interrogate`](../interrogate/SKILL.md) |
+| Diagnose a failure or investigate a regression | [`$diagnosing-bugs`](../diagnosing-bugs/SKILL.md) |
+| Investigate recurring mistakes and recommend prevention | [`$correct`](../correct/SKILL.md), assessment first |
+| Work test-first or use TDD | [`$tdd`](../tdd/SKILL.md) |
+| Draft a pull request description | [`$pr`](../pr/SKILL.md) |
+| Write a local handoff document for another session | [`$handoff`](../handoff/SKILL.md) |
+| Reconstruct why a past decision was made | [`$why`](../why/SKILL.md) |
+| Explain the technical terms for my idea and rewrite it | [`$reframe`](../reframe/SKILL.md) |
+| Restate my intended outcome in your own words | [`$in-your-own-words`](../in-your-own-words/SKILL.md) |
+| Mentor me or teach me to rebuild this by hand | [`$mentor`](../mentor/SKILL.md), suspending project work for the lesson |
+| Review this conversation for lasting skill improvements | [`$reflect`](../reflect/SKILL.md) |
+| Visualize a TLA+ model or explain a Lean proof as a chart | [`$statechart`](../statechart/SKILL.md) |
+| Create a reusable project skill for checking an actual workflow | [`$create-verification-skill`](../create-verification-skill/SKILL.md) |
+| Audit or update an existing workflow verification skill | [`$maintain-verification-skill`](../maintain-verification-skill/SKILL.md) |
+| Create a formal verification skill for a model, invariant, or proof | [`$create-formal-verification-skill`](../create-formal-verification-skill/SKILL.md) |
+| Reconcile an existing formal verification skill with changed code | [`$maintain-formal-verification-skill`](../maintain-formal-verification-skill/SKILL.md) |
 
-- For historical intent, consult [Why](../why/SKILL.md). For vocabulary that clarifies the user's request, consult [Reframe](../reframe/SKILL.md). Keep inference and suggestions separate from decisions.
-- Leave [Statechart](../statechart/SKILL.md) runs and [Interrogate](../interrogate/SKILL.md) assessments to explicit requests. Reference existing evidence when useful.
-- For a quick catch-up or a return after an interruption, use [session resume](playbooks/session-resume.md). Keep recap-only requests in chat.
+Distinguish an interview about the user's thinking from adversarial review of code. For ambiguous “stress-test this”, clarify whether they want questioning, adversarial checks, or a performance test. Keep ordinary feedback conversational.
+
+“Plan this feature” stays in planning. “Verify this fix” uses existing authorized checks. Neither requests a specification or new verification infrastructure. Use [session resume](playbooks/session-resume.md) for a quick recap or issue checkpoint. Keep recap-only requests in chat.
 
 [Full decision and approval rules](STRATEGY.md)
 
