@@ -1,0 +1,5 @@
+interface:
+  display_name: "Maintain a formal verification skill"
+  short_description: "Detect stale models and distinguish real violations"
+policy:
+  allow_implicit_invocation: false

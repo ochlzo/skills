@@ -1,0 +1,5 @@
+interface:
+  display_name: Improve Codebase Architecture
+  short_description: Assess architecture with an offline visual report
+policy:
+  allow_implicit_invocation: false

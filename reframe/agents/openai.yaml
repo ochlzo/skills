@@ -1,0 +1,5 @@
+interface:
+  display_name: Reframe
+  short_description: Translate an idea into precise engineering language.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Software mentor"
+  short_description: "Understand a mechanism and practice a design decision"
+policy:
+  allow_implicit_invocation: false

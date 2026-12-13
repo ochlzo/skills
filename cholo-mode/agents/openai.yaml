@@ -1,0 +1,5 @@
+policy:
+  allow_implicit_invocation: false
+interface:
+  display_name: Cholo Mode
+  short_description: Guide project work with adaptive engineering playbooks

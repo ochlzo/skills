@@ -1,0 +1,5 @@
+interface:
+  display_name: "Create a verification skill"
+  short_description: "Build a repeatable check for real user workflows"
+policy:
+  allow_implicit_invocation: false

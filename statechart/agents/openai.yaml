@@ -1,0 +1,5 @@
+interface:
+  display_name: Statechart
+  short_description: Visualize bounded TLA+ checks or Lean 4 proof evidence.
+policy:
+  allow_implicit_invocation: false
